@@ -1,5 +1,7 @@
 # DSCI550_Project2
 
+The [overall experiment report](reports/PROJECT2_EXPERIMENT_REPORT.md) follows the Numerai v6 study from the original baseline through round 1408. It includes the weekly historical comparison, official interim scores, and the submission record as of November 28, 2026. A [printable PDF](reports/PROJECT2_EXPERIMENT_REPORT.pdf) is also available.
+
 [Competition website submissions](numerai_submissions/README.md) lists seven direct CSV uploads and three predictions Numerai carried into rounds 1400 and 1402. Each round links to its competition records and prediction files.
 
 ## November 16, 2026 optimized candidate
