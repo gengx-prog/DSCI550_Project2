@@ -1,0 +1,82 @@
+{
+  "owner": "Xinchen Geng",
+  "repo": "gengx-prog/DSCI550_Project2",
+  "commit": "22a0b43b19bb3e403234c3e2d533a2a4aee29037",
+  "sources": [
+    {
+      "url": "https://github.com/gengx-prog/DSCI550_Project2/blob/22a0b43b19bb3e403234c3e2d533a2a4aee29037/XinchenGeng_1116baseline/results/xinchen_baseline_20261116_round1399_latest/per_date_metrics.csv",
+      "sha256": "a75b2490bfb58679691fa1d6b74f7a7a5f6b5934ec823e408f27256c2ee55a6e",
+      "git_blob_sha1": "1d6baea38058141d2d61e01acddbbc906f755809",
+      "input_rows": 372,
+      "filters": {
+        "split": "holdout",
+        "model": "B0_small_main"
+      },
+      "mappings": {
+        "b0_small": [
+          "CORR",
+          "NCORR"
+        ],
+        "stock_count": "n_rows"
+      }
+    },
+    {
+      "url": "https://github.com/gengx-prog/DSCI550_Project2/blob/22a0b43b19bb3e403234c3e2d533a2a4aee29037/reports/evidence/weekly_comparison.csv",
+      "sha256": "92b9082863fa07469eab0750a22154f4a60c4f8f901885521e9ea5972630c34e",
+      "git_blob_sha1": "de7e1349011ea01f8ba22d2e8aba8fc3ae2b1b7f",
+      "input_rows": 189,
+      "mappings": {
+        "fixed_all_features": [
+          "baseline_corr",
+          "baseline_ncorr"
+        ],
+        "trailing_tree_25": [
+          "main_corr",
+          "main_ncorr"
+        ],
+        "stock_count": "stock_count"
+      }
+    }
+  ],
+  "primary": {
+    "weeks": 187,
+    "first": "2023-01-06",
+    "last": "2026-07-31",
+    "stock_date_rows": 1261556,
+    "reason_for_cutoff": "Preserves the previously specified 187-week comparison window."
+  },
+  "full_archive": {
+    "weeks": 189,
+    "first": "2023-01-06",
+    "last": "2026-08-14",
+    "additional_dates": [
+      "2026-08-07",
+      "2026-08-14"
+    ],
+    "equal_week_means": {
+      "b0_small": {
+        "CORR": 0.009575588016474451,
+        "NCORR": 0.010132015002818164
+      },
+      "fixed_all_features": {
+        "CORR": 0.026486431801420015,
+        "NCORR": 0.030727043012064584
+      },
+      "trailing_tree_25": {
+        "CORR": 0.03348718374643254,
+        "NCORR": 0.03927379727152887
+      }
+    }
+  },
+  "method": "Source CORR and NCORR are cross-sectional within a date. Raw CORR is primary and neutralized CORR supplemental. Each week receives equal weight. Weekly counts match across both sources. Aggregate CSVs alone cannot verify ticker identity.",
+  "interpretation": "These models used previously examined development history. Chronological evaluation and descriptive uncertainty intervals do not remove model-selection bias.",
+  "uncertainty": {
+    "method": "Circular blocks of paired weekly differences sampled with replacement and trimmed to 187 values. Percentile bounds for the pooled mean only.",
+    "block_weeks": [
+      13,
+      26
+    ],
+    "replicates": 2000,
+    "seed": 20261122
+  }
+}

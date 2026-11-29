@@ -1,0 +1,2 @@
+# Keep the measured files byte-identical to SHA256SUMS across Git checkouts.
+* -text

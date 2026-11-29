@@ -1,0 +1,23 @@
+{
+  "snapshot": "Round 1399, November 16, 2026",
+  "primary_replay_snapshot": "Round 1392, November 5, 2026",
+  "invocation": "reconcile_b0.py --raw <round1399 v6.0 directory> --output <new directory>",
+  "source_manifest_sha256_by_file": {
+    "v6.0/features.json": "ee6c00bc9d5cb78aaab986630138512945301a3c588865ad61da5d0dea5ff634",
+    "v6.0/train.parquet": "ac81951d1ff5925475e015d83d1252483e9c84d60f6963b2fdae7a197210bca0",
+    "v6.0/validation.parquet": "39f7d75445e07a3597eb2b0d206b96d420fcd64255aee83f9dc94dd6f1913bd7"
+  },
+  "shared_sample_and_coverage": {
+    "ordered_training_key_sha256_crlf": "6e8d08a0225e3249eff6e676b9d0cc10ef66b016276e1f0af24a2c8bd1f11b57",
+    "sample_feature_bytes_sha256": "44e67f68ca8ab2cc478d3c51270349c6691766f80ce7c8224653ed71a0ae66c3",
+    "sample_rows": 200000,
+    "weeks": 187
+  },
+  "max_abs_weekly_corr_difference_vs_primary": {
+    "team_refit": 0.0,
+    "xinchen_refit": 0.0,
+    "team_with_xinchen_feature_seed": 0.0,
+    "xinchen_with_team_feature_seed": 0.0
+  },
+  "weekly_date_sets_match": true
+}

@@ -1,0 +1,51 @@
+{
+  "round": 1409,
+  "tournament": "Numerai Classic v6.0 (8)",
+  "feature_date": "2026-11-27",
+  "frozen_weights_from_round": 1404,
+  "live_input_sha256": "b3e3bfa58fc9a7d21ed9b24e51fb95192e4b4c647867ee7459e377f0967b16dd",
+  "generation_manifest_sha256": "77dcfdbc09a00889743666f83aaee5c127ce21dbb661d1e387c46200f20b8ba1",
+  "receipt_archive_sha256": "8d4649d900d2ec9c119966249b58f4d7a4127d389e595f46938fcd2efed5c244",
+  "local_checks": "CSV bytes match the generation manifest and the archived receipt. The two CSVs have the official live ticker order and finite within-date average percentile ranks.",
+  "online_checks": "Public model records match the archived submission IDs, feature date and submitted/accepted counts. On-time status comes from the archived website receipt.",
+  "public_endpoint": "https://api-tournament.numer.ai/",
+  "public_checked_utc": "2026-11-29T00:43:58.106004+00:00",
+  "slots": [
+    {
+      "model": "JACKIE_GENG_BASELINE",
+      "model_id": "c924ed83-f808-447c-ab3f-a2208dd15546",
+      "submission_id": "dc89e0e4-1f12-4b11-842c-e1d557979fd2",
+      "timing_shown_on_archived_receipt": "On-time",
+      "receipt_verified_utc": "2026-11-28T13:15:26.133647+00:00",
+      "filename": "JACKIE_GENG_BASELINE_round1409.csv",
+      "csv_sha256": "d4c63250a64d016be477690fc82efdf2e8e03c0a7c7b78af1f3f184f1c1de1fe",
+      "rows": 7030,
+      "unique_tickers": 7030,
+      "distinct_predictions": 7030,
+      "submitted": 7030,
+      "accepted": 7030,
+      "round_resolved": false,
+      "public_score_entries": 7,
+      "public_non_null_scores": 0,
+      "latest_scoring_day": null
+    },
+    {
+      "model": "JACKIE_GENG",
+      "model_id": "957368db-a58c-4bd3-b63c-c32fe6b8f120",
+      "submission_id": "cf099796-cc3b-434c-948e-f79b02620852",
+      "timing_shown_on_archived_receipt": "On-time",
+      "receipt_verified_utc": "2026-11-28T13:15:42.870477+00:00",
+      "filename": "JACKIE_GENG_round1409.csv",
+      "csv_sha256": "8fde5cde47c8af679ba80939e3e52eba0ceea4e15c2eee75a75aeb0c68660afd",
+      "rows": 7030,
+      "unique_tickers": 7030,
+      "distinct_predictions": 6523,
+      "submitted": 7030,
+      "accepted": 7030,
+      "round_resolved": false,
+      "public_score_entries": 7,
+      "public_non_null_scores": 0,
+      "latest_scoring_day": null
+    }
+  ]
+}

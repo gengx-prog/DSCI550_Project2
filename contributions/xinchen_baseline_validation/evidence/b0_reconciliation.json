@@ -1,0 +1,183 @@
+{
+  "status": "passed",
+  "scope": "Original fixed B0s only, on 187 matched historical holdout dates.",
+  "conclusion": "Changing just the feature_fraction_seed reproduced the other B0 in both directions.",
+  "input_checks": {
+    "feature_count": 100,
+    "features_json_sha256": "ee6c00bc9d5cb78aaab986630138512945301a3c588865ad61da5d0dea5ff634",
+    "raw_training_rows": 4329443,
+    "eligible_training_rows": 4329443,
+    "sample_rows": 200000,
+    "training_target_aliases_equal_on_all_eligible_rows": true,
+    "raw_and_prepared_sample_keys_features_labels_match_in_order": true,
+    "ordered_training_key_sha256_crlf": "6e8d08a0225e3249eff6e676b9d0cc10ef66b016276e1f0af24a2c8bd1f11b57",
+    "sample_feature_bytes_sha256": "44e67f68ca8ab2cc478d3c51270349c6691766f80ce7c8224653ed71a0ae66c3",
+    "raw_and_prepared_evaluation_keys_features_labels_match_in_order": true,
+    "weeks": 187,
+    "stock_date_rows": 1261556,
+    "first_week": "2023-01-06",
+    "last_week": "2026-07-31",
+    "evaluation_target_aliases_equal_on_all_rows": true
+  },
+  "source_sha256": {
+    "https://raw.githubusercontent.com/snadig-usc/DSCI550_Project2/f2485abebe1faca460c47555f2f6be1d0485dc5e/code/common.py": "a502d6c66256eacc4fd2b5e641038bb338c04dae447498b0f881a9d647160ad8",
+    "https://raw.githubusercontent.com/snadig-usc/DSCI550_Project2/f2485abebe1faca460c47555f2f6be1d0485dc5e/code/03_prepare.py": "add3381373521183921c18f7d556d9f0ba1403aa4f02efc43fddc10128abacf4",
+    "https://raw.githubusercontent.com/snadig-usc/DSCI550_Project2/f2485abebe1faca460c47555f2f6be1d0485dc5e/code/04_experiments.py": "b70d21f6ab375be3d2d2d80d94f8cee9e5efab414a9f6b2eabe45f1e067c2750",
+    "https://raw.githubusercontent.com/gengx-prog/DSCI550_Project2/22a0b43b19bb3e403234c3e2d533a2a4aee29037/XinchenGeng_1106baseline/scripts/run_xinchen_baseline.py": "3152a73aae9f91072e76d3666bee9d5f10fc8d2eae20766341c0c52358de00af",
+    "https://raw.githubusercontent.com/gengx-prog/DSCI550_Project2/22a0b43b19bb3e403234c3e2d533a2a4aee29037/XinchenGeng_1106baseline/scripts/run_experiments.py": "3ed86ff054f981dd9914ab6965c4d98575e8b4c41dcf859228845957a4dac5d7",
+    "https://raw.githubusercontent.com/gengx-prog/DSCI550_Project2/22a0b43b19bb3e403234c3e2d533a2a4aee29037/XinchenGeng_1106baseline/results/xinchen_baseline_20261105_latest/run.json": "78c370a3230b23a2aef396d8cd409f00f12581077375a05218a7daa9e0db0572",
+    "https://raw.githubusercontent.com/snadig-usc/DSCI550_Project2/f2485abebe1faca460c47555f2f6be1d0485dc5e/results/model/holdout_per_date.csv": "3754d5aeb4d4227c6f429ffe8c2a612d1da509f5222a114037024b442113a0b9",
+    "https://raw.githubusercontent.com/gengx-prog/DSCI550_Project2/22a0b43b19bb3e403234c3e2d533a2a4aee29037/XinchenGeng_1106baseline/results/xinchen_baseline_20261105_latest/per_date_metrics.csv": "f1f5fef8bf0b34ddd2f640b5e09cf6f30cc218eab3d135f91825690c8d23268c",
+    "https://raw.githubusercontent.com/snadig-usc/DSCI550_Project2/f2485abebe1faca460c47555f2f6be1d0485dc5e/results/model/models/B0_0.txt": "6cd40d38ee68558bdc88a11af7a2b626dcacb0102f046b54ae08f31fe5c4b794"
+  },
+  "archived_xinchen_model_sha256": "17719df416662680e7c01aca30ab210265feb1d1ad9ded94b272eb0ac4f3db56",
+  "package_versions": {
+    "lightgbm": "4.7.0",
+    "pandas": "3.0.0",
+    "pyarrow": "25.0.0",
+    "numpy": "2.4.2",
+    "scipy": "1.17.0"
+  },
+  "team_original_package_versions": "Unpinned; check against the released model and per-week scores.",
+  "team_saved_parameters": {
+    "seed": "7",
+    "num_threads": "12",
+    "feature_fraction": "0.1",
+    "feature_fraction_seed": "7040",
+    "bagging_seed": "17422",
+    "data_random_seed": "61",
+    "deterministic": "0",
+    "force_col_wise": "0",
+    "force_row_wise": "0"
+  },
+  "xinchen_original_packages": {
+    "lightgbm": "4.7.0",
+    "numpy": "2.4.2",
+    "pandas": "3.0.0",
+    "pyarrow": "25.0.0",
+    "numerai-tools": "0.7.2",
+    "scipy": "1.17.0",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "refit_parameters": {
+    "team_refit": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "num_leaves": 31,
+      "colsample_bytree": 0.1,
+      "verbosity": -1,
+      "random_state": 7,
+      "n_jobs": 12
+    },
+    "xinchen_refit": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "num_leaves": 31,
+      "colsample_bytree": 0.1,
+      "verbosity": -1,
+      "n_jobs": 12,
+      "random_state": 7,
+      "feature_fraction_seed": 7,
+      "bagging_seed": 7,
+      "data_random_seed": 7,
+      "deterministic": true,
+      "force_col_wise": true
+    },
+    "team_with_xinchen_feature_seed": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "num_leaves": 31,
+      "colsample_bytree": 0.1,
+      "verbosity": -1,
+      "random_state": 7,
+      "n_jobs": 12,
+      "feature_fraction_seed": 7
+    },
+    "xinchen_with_team_feature_seed": {
+      "n_estimators": 300,
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "num_leaves": 31,
+      "colsample_bytree": 0.1,
+      "verbosity": -1,
+      "n_jobs": 12,
+      "random_state": 7,
+      "feature_fraction_seed": 7040,
+      "bagging_seed": 7,
+      "data_random_seed": 7,
+      "deterministic": true,
+      "force_col_wise": true
+    }
+  },
+  "mean_weekly_corr": {
+    "team_published_corr": 0.0037685368178073655,
+    "xinchen_published_corr": 0.009496444079050169,
+    "team_released": 0.00376853681780738,
+    "xinchen_archived": 0.009496444079050202,
+    "team_refit": 0.00376853681780738,
+    "xinchen_refit": 0.009496444079050202,
+    "team_with_xinchen_feature_seed": 0.009496444079050202,
+    "xinchen_with_team_feature_seed": 0.00376853681780738
+  },
+  "xinchen_minus_team_published_mean_corr": 0.005727907261242804,
+  "weekly_score_checks": {
+    "team_released": {
+      "reference": "team_published_corr",
+      "max_abs_weekly_corr_error": 8.573870780015369e-16
+    },
+    "team_refit": {
+      "reference": "team_published_corr",
+      "max_abs_weekly_corr_error": 8.573870780015369e-16
+    },
+    "xinchen_refit": {
+      "reference": "xinchen_published_corr",
+      "max_abs_weekly_corr_error": 9.974659986866641e-17
+    },
+    "team_with_xinchen_feature_seed": {
+      "reference": "xinchen_published_corr",
+      "max_abs_weekly_corr_error": 9.974659986866641e-17
+    },
+    "xinchen_with_team_feature_seed": {
+      "reference": "team_published_corr",
+      "max_abs_weekly_corr_error": 8.573870780015369e-16
+    },
+    "xinchen_archived": {
+      "reference": "xinchen_published_corr",
+      "max_abs_weekly_corr_error": 9.974659986866641e-17
+    }
+  },
+  "prediction_checks": {
+    "team_refit_vs_team_released": {
+      "max_absolute_prediction_difference": 1.1102230246251565e-16,
+      "equal_tree_dump": false,
+      "exactly_equal_predictions": 1261246
+    },
+    "xinchen_refit_vs_xinchen_archived": {
+      "max_absolute_prediction_difference": 0.0,
+      "equal_tree_dump": true,
+      "exactly_equal_predictions": 1261556
+    },
+    "team_with_xinchen_feature_seed_vs_xinchen_refit": {
+      "max_absolute_prediction_difference": 2.220446049250313e-16,
+      "equal_tree_dump": false,
+      "exactly_equal_predictions": 1259157
+    },
+    "xinchen_with_team_feature_seed_vs_team_released": {
+      "max_absolute_prediction_difference": 2.220446049250313e-16,
+      "equal_tree_dump": false,
+      "exactly_equal_predictions": 1260171
+    }
+  },
+  "canonical_tree_sha256": {
+    "team_released": "4c885e8e37e59a0314caced9db2d9fd90c6468636321e5c0c3b644bed5b2b793",
+    "xinchen_archived": "46b2cf0b1847ad82bdb091c66a02599a2d59037bfa1fd878b1c084167bc98eb5",
+    "team_refit": "67a8091d22f666f17825cfec034e25279bf423b2129b6375a0faa1359b0a08c6",
+    "xinchen_refit": "46b2cf0b1847ad82bdb091c66a02599a2d59037bfa1fd878b1c084167bc98eb5",
+    "team_with_xinchen_feature_seed": "f5dc11f9deaf77417a89f5574212f85857ed85efc3916eec42024c6b53836f66",
+    "xinchen_with_team_feature_seed": "1d281ba7632f1559165dac564b11d3b78840eb2f180ef533583d264cccf02bb8"
+  }
+}
